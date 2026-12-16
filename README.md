@@ -22,6 +22,12 @@ git push ─► Jenkins (pod in EKS)
 Internet ─► LoadBalancer ─► Nginx (2 replicas) ─► app1-service / app2-service (ClusterIP, port 3000)
 ```
 
+## Screenshots
+
+| Pipeline in Jenkins (running on EKS) | A build: Kaniko and kubectl agents provisioned as a pod |
+|---|---|
+| ![Jenkins pipeline](docs/jenkins-pipeline.png) | ![Jenkins build](docs/jenkins-build.png) |
+
 ## Layout
 
 | Folder | What |
